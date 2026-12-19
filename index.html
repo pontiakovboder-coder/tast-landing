@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Карбон — бюро сайтов</title>
+    <meta
+      name="description"
+      content="Карбон делает читаемые сайты в тёмном графите: визитка, сайт компании и сопровождение. Два ползунка считают стоимость, форма проверяет поля."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">К содержанию</a>
+
+    <header class="header">
+      <div class="wrap header__bar">
+        <a class="logo" href="#top">
+          <span class="logo__name">Карбон</span>
+          <span class="logo__meta">бюро сайтов</span>
+        </a>
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          Меню
+        </button>
+        <nav class="nav" id="nav" aria-label="Разделы страницы">
+          <a href="#services">Услуги</a>
+          <a href="#calculator">Стоимость</a>
+          <a href="#request">Заявка</a>
+          <a class="btn btn--small" href="#request">Обсудить</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap hero__grid">
+          <div>
+            <p class="eyebrow">Тёмный графит · высокий контраст</p>
+            <h1>Сайт, который читается без усилия</h1>
+            <p class="lead">
+              Карбон собирает визитки и сайты компаний: крупный текст, спокойный
+              фон, короткий путь к заявке. Цена считается на странице — до
+              разговора, а не после.
+            </p>
+            <div class="hero__actions">
+              <a class="btn" href="#calculator">Рассчитать стоимость</a>
+              <a class="btn btn--ghost" href="#services">Смотреть услуги</a>
+            </div>
+          </div>
+          <dl class="facts">
+            <div>
+              <dt>Формат</dt>
+              <dd>Одна страница или несколько разделов</dd>
+            </div>
+            <div>
+              <dt>Работа</dt>
+              <dd>Удалённо, ответ в рабочий день</dd>
+            </div>
+            <div>
+              <dt>Ориентир</dt>
+              <dd>От 37&nbsp;500&nbsp;₽ за первую страницу</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section" id="services" aria-labelledby="services-title">
+        <div class="wrap">
+          <div class="section__head">
+            <h2 id="services-title">Три формата работы</h2>
+            <p>Выберите то, что нужно сейчас. Смешивать пакеты не обязательно.</p>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <p class="card__index">01</p>
+              <h3>Визитка</h3>
+              <p>
+                Одна страница: кто вы, чем полезны и как начать разговор. Для
+                специалиста или небольшой команды.
+              </p>
+              <ul>
+                <li>Структура и адаптив</li>
+                <li>Форма заявки</li>
+                <li>Проверка скорости</li>
+              </ul>
+              <p class="card__price">от 48&nbsp;000&nbsp;₽</p>
+            </article>
+            <article class="card">
+              <p class="card__index">02</p>
+              <h3>Сайт компании</h3>
+              <p>
+                Несколько разделов — услуги, кейсы, контакты — с навигацией, в
+                которой не теряются.
+              </p>
+              <ul>
+                <li>Карта страниц</li>
+                <li>Шаблоны разделов</li>
+                <li>Аналитика переходов</li>
+              </ul>
+              <p class="card__price">от 120&nbsp;000&nbsp;₽</p>
+            </article>
+            <article class="card">
+              <p class="card__index">03</p>
+              <h3>Сопровождение</h3>
+              <p>
+                Сайт уже есть. Правим тексты и блоки, следим, чтобы страницы
+                открывались быстро.
+              </p>
+              <ul>
+                <li>Пакет часов в месяц</li>
+                <li>Мелкие доработки</li>
+                <li>Приоритет в очереди</li>
+              </ul>
+              <p class="card__price">от 18&nbsp;000&nbsp;₽ / мес</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="calculator" aria-labelledby="calc-title">
+        <div class="wrap">
+          <div class="section__head">
+            <h2 id="calc-title">Калькулятор стоимости</h2>
+            <p>
+              Два ползунка. База — 28&nbsp;000&nbsp;₽, каждая страница добавляет
+              9&nbsp;500&nbsp;₽. Срок короче четырёх недель поднимает цену, длиннее —
+              немного снижает. Итог округляется до сотен рублей. Это ориентир, не счёт.
+            </p>
+          </div>
+
+          <div class="calc">
+            <div class="calc__controls">
+              <div class="slider">
+                <div class="slider__top">
+                  <label for="pages">Объём</label>
+                  <output id="pages-out" for="pages">5 страниц</output>
+                </div>
+                <input
+                  id="pages"
+                  type="range"
+                  min="1"
+                  max="12"
+                  step="1"
+                  value="5"
+                  aria-describedby="pages-hint"
+                />
+                <p class="hint" id="pages-hint">От 1 до 12 страниц.</p>
+              </div>
+
+              <div class="slider">
+                <div class="slider__top">
+                  <label for="weeks">Срок</label>
+                  <output id="weeks-out" for="weeks">4 недели</output>
+                </div>
+                <input
+                  id="weeks"
+                  type="range"
+                  min="1"
+                  max="8"
+                  step="1"
+                  value="4"
+                  aria-describedby="weeks-hint"
+                />
+                <p class="hint" id="weeks-hint">От 1 до 8 недель. Четыре недели — базовый темп.</p>
+              </div>
+            </div>
+
+            <div class="calc__total" aria-live="polite">
+              <p class="calc__label">Итого</p>
+              <p class="calc__price" id="price">75&nbsp;500&nbsp;₽</p>
+              <ul class="breakdown" id="breakdown">
+                <li>28&nbsp;000&nbsp;₽ база</li>
+                <li>+ 47&nbsp;500&nbsp;₽ за 5 страниц</li>
+                <li>× 1,00 за срок</li>
+              </ul>
+              <p class="hint" id="pace">Базовый темп работы.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="request" aria-labelledby="request-title">
+        <div class="wrap request">
+          <div class="section__head">
+            <h2 id="request-title">Заявка</h2>
+            <p>
+              Напишите, что нужно сделать. Поля проверяются до отправки: пустые и
+              неверные значения не уходят дальше формы.
+            </p>
+          </div>
+
+          <form class="form" id="request-form" novalidate>
+            <div class="form__grid">
+              <div class="field">
+                <label for="name">Имя</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Анна Ковалёва"
+                  aria-describedby="error-name"
+                  aria-invalid="false"
+                />
+                <p class="field-error" id="error-name"></p>
+              </div>
+              <div class="field">
+                <label for="email">Эл. почта</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  inputmode="email"
+                  placeholder="anna@example.com"
+                  aria-describedby="error-email"
+                  aria-invalid="false"
+                />
+                <p class="field-error" id="error-email"></p>
+              </div>
+              <div class="field field--wide">
+                <label for="phone">Телефон</label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  placeholder="+7 900 000-00-00"
+                  aria-describedby="error-phone"
+                  aria-invalid="false"
+                />
+                <p class="field-error" id="error-phone"></p>
+              </div>
+              <div class="field field--wide">
+                <label for="message">Задача</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Нужна визитка для мастерской: услуги, пара работ и форма связи."
+                  aria-describedby="error-message"
+                  aria-invalid="false"
+                ></textarea>
+                <p class="field-error" id="error-message"></p>
+              </div>
+            </div>
+            <button class="btn" type="submit">Отправить заявку</button>
+          </form>
+
+          <div class="success" id="form-success" hidden tabindex="-1">
+            <h3>Заявка проверена</h3>
+            <p>
+              Поля заполнены верно. Это демонстрация: сообщение остаётся в браузере
+              и никуда не отправляется.
+            </p>
+            <button class="btn btn--ghost" type="button" id="form-reset">
+              Заполнить ещё раз
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__bar">
+        <p>Карбон · сайты с упором на чтение</p>
+        <p>© 2026</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
